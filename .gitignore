@@ -1,0 +1,17 @@
+# PlatformIO / ESP-IDF
+.pio/
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+.vscode/
+# Tests
+test/out/
+test/*.o
+test/test_app
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
